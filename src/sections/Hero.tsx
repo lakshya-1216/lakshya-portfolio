@@ -14,7 +14,7 @@ export function Hero() {
       </div>
       <figure className="hero-portrait">
         <img src={portfolio.profileImage} alt="Lakshya Khandelwal in front of a carved stone monument" />
-        <figcaption>01 — LAKSHYA KHANDELWAL</figcaption>
+        <figcaption>LAKSHYA KHANDELWAL</figcaption>
       </figure>
       <aside className="hero-aside"><span className="aside-label">LINKS & LOCATION</span>
         <span className="hero-location">{portfolio.location}</span>

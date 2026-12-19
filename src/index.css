@@ -63,8 +63,8 @@ a:focus-visible,button:focus-visible { outline: 2px solid #a0a0a0; outline-offse
 .hero-project-link:hover { color: var(--text-secondary); border-color: var(--text-primary); }
 .hero-project-link:hover svg,.project-text-links a:hover svg,.contact-links a:hover svg,.text-link:hover svg { transform: translate(2px,-2px); }
 .hero-portrait { position: relative; overflow: hidden; margin: 0; border: 1px solid #333; }
-.hero-portrait img { display: block; width: 100%; aspect-ratio: 3/4; object-fit: cover; object-position: center 38%; filter: grayscale(1) contrast(1.04); transition: transform .4s ease,filter .4s ease; }
-.hero-portrait:hover img { transform: scale(1.025); filter: grayscale(.8) contrast(1.04); }
+.hero-portrait img { display: block; width: 100%; aspect-ratio: 3/4; object-fit: cover; object-position: center 38%; filter: saturate(1.08) contrast(1.02); transition: transform .4s ease,filter .4s ease; }
+.hero-portrait:hover img { transform: scale(1.025); filter: saturate(1.12) contrast(1.03); }
 .hero-portrait figcaption { padding: 8px 9px; color: var(--text-muted); background: var(--background-secondary); font: 7px var(--sans-display); letter-spacing: .1em; }
 .hero-aside { display: flex; flex-direction: column; align-items: stretch; align-self: stretch; padding-top: 5px; }
 .aside-label { margin-bottom: 9px; font-size: 8px; }
