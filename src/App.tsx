@@ -6,7 +6,7 @@ import { About } from './sections/About'
 import { Skills } from './sections/Skills'
 import { Projects } from './sections/Projects'
 import { Experience } from './sections/Experience'
-import { Achievements } from './sections/Achievements'
+import { Leadership } from './sections/Leadership'
 import { Contact } from './sections/Contact'
 export default function App() {
   useEffect(() => {
@@ -26,5 +26,5 @@ export default function App() {
     })
     return () => observer.disconnect()
   }, [])
-  return <><Navbar/><main><Hero/><About/><Skills/><Projects/><Experience/><Achievements/><Contact/></main><Footer/></>
+  return <><Navbar/><main><Hero/><About/><Projects/><Experience/><Skills/><Leadership/><Contact/></main><Footer/></>
 }

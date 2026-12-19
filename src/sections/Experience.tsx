@@ -1,4 +1,15 @@
-import { BriefcaseBusiness, GraduationCap } from 'lucide-react'
 import { portfolio } from '../data/portfolio'
 import { SectionHeading } from '../components/SectionHeading'
-export function Experience() { return <section id="experience" className="section-wrap experience-section"><SectionHeading eyebrow="The path so far" title="Experience & education." intro="Learning in the classroom, applying it through hands-on work."/><div className="timeline">{portfolio.experience.map((item) => <article className="timeline-item" key={item.company}><span className="timeline-icon"><BriefcaseBusiness size={17}/></span><div className="timeline-content"><span className="eyebrow">INTERNSHIP</span><h3>{item.role}</h3><p className="timeline-company">{item.company}</p>{item.period && <span className="timeline-period">{item.period}</span>}{item.description && <p>{item.description}</p>}</div><span className="timeline-note">Technical experience</span></article>)}{portfolio.education.slice(0, 1).map((item) => <article className="timeline-item" key={item.institution}><span className="timeline-icon"><GraduationCap size={17}/></span><div className="timeline-content"><span className="eyebrow">EDUCATION</span><h3>{item.degree}</h3><p className="timeline-company">{item.institution}</p><span className="timeline-period">{item.duration} · {item.result}</span></div><span className="timeline-note">Currently studying</span></article>)}</div></section> }
+
+export function Experience() {
+  return <section id="experience" className="section-wrap experience-section">
+    <SectionHeading eyebrow="03 / Professional experience" title="Software, in the world." intro="A first-hand view of how software moves from an idea to a production environment." />
+    {portfolio.experience.map((item, index) => <article className="experience-feature" key={item.company}>
+      <div className="experience-meta"><span className="timeline-index">0{index + 1} / PREVIOUS EXPERIENCE</span><span>{item.period} — Ended {item.endDate} · {item.location}</span></div>
+      <div className="experience-title"><div><h3>{item.company}</h3><p>{item.role}</p></div><span className="experience-marker">COMPLETED INTERNSHIP</span></div>
+      <div className="experience-body"><ol>{item.responsibilities.map((responsibility, i) => <li key={responsibility}><span>0{i + 1}</span><p>{responsibility}</p></li>)}</ol>
+        <aside className="experience-highlight"><span>IN PRODUCTION</span><p>{item.highlight}</p></aside>
+      </div>
+    </article>)}
+  </section>
+}
